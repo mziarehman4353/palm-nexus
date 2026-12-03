@@ -1,0 +1,18 @@
+# Local data, credentials and execution outputs
+.env
+.env.*
+*.token
+*secret*
+credentials.json
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+output/
+*.zip
+*.npz
+*.npy
+*.tif
+*.tiff
+*.gpkg
+*.h5
+*.h5ad
