@@ -3,6 +3,6 @@ message: "Cite the corresponding dataset or final journal article when available
 title: "PALM-Nexus: research code and evaluation scripts"
 type: software
 authors:
-  - given-names: Zia Ul Rehman
-    family-names: Zafar
-repository-code: https://github.com/mziarehman4353/palm-nexus
+  - given-names:
+    family-names: 
+repository-code:
